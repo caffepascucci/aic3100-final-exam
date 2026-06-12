@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+data/
+experiment_results.csv
+best_config.json
+submission.csv
+
+.venv/
+venv/
+env/
